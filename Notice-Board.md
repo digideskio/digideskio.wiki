@@ -1,4 +1,4 @@
-Welcome to the digidesk.io documentation achieve!
+This is the official documentation archive for digidesk.io !
 
 This document might guide you to learn the best practices of the web and implement the technology and knowledge locally.
 
